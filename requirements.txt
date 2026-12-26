@@ -1,0 +1,8 @@
+# YARPOSE AI/ML Conceptual Layers v2
+plotly>=6.0
+numpy>=1.24
+Pillow>=10.0
+requests>=2.31
+
+# optional: static PNG export (fig.write_image / --png)
+kaleido>=1.0
