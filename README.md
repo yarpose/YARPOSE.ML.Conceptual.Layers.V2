@@ -22,7 +22,7 @@ python build_v2.py
 
 ## Why it moved off Plotly
 
-v2 was a 3-D Plotly scene, and that turned out to be the wrong tool for a
+v1 was a 3-D Plotly scene, and that turned out to be the wrong tool for a
 logo-heavy diagram for one hard reason:
 
 > **Plotly's 3-D scene cannot place an image at a point in space.**
@@ -45,7 +45,7 @@ Both v3 views fix that at the root:
   the thing Plotly simply could not do, and it is why the 3-D view needed a
   different engine rather than more tuning.
 
-| | v2 (Plotly 3-D) | v3 (D3 + SVG) |
+| | v1 (Plotly 3-D) | v2 (D3 + SVG) |
 |---|---|---|
 | Logos | rasterised onto meshes, ~45 px, soft | real `<image>`, crisp at any zoom |
 | File size | 11 MB | **1.3 MB** |
@@ -287,7 +287,7 @@ out/                       generated HTML and dataset.json
 
 ---
 
-## v2
+## Legacy
 
 The Plotly build is still in the tree (`AI_ML_3D_CLayers_v2.py`,
 `ailayers/render3d.py`, `ailayers/page.py`) and still works. It shares the
