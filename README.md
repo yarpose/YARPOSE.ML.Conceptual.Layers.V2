@@ -295,7 +295,8 @@ same `taxonomy.py`, so curating the data updates both.
 
 ## Demo View
 
-![AL_ML_V2_Demo](media/AL_ML_V2_Demo.mp4)
+[AL_ML_V2_Demo](media/AL_ML_V2_Demo.mp4)
+![AL_ML_V2_Demo](media/AL_ML_V2_Demo.gif)
 
 ## License
 
