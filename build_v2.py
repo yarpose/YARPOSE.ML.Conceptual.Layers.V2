@@ -2,17 +2,17 @@
 # -*- coding: utf-8 -*-
 """
 build_v2.py
-AI / ML Ecosystem Conceptual Layers -- v3, rendered in the browser.
+AI / ML Ecosystem Conceptual Layers -- v2, rendered in the browser.
 
-v2 was built on Plotly's 3-D scene, which cannot place an image at a point
+v1 was built on Plotly's 3-D scene, which cannot place an image at a point
 in space at all. Every logo therefore had to be rasterised onto a mesh,
 which is why they were soft, small, and why the static export kept coming
-out distorted. v3 draws in SVG instead: a logo is a real <image>, so it is
+out distorted. v2 draws in SVG instead: a logo is a real <image>, so it is
 crisp at any zoom, and the layout is ordinary CSS flow, so it reflows.
 
-    python build_v3.py                 # build + open
-    python build_v3.py --refresh       # re-fetch logos and rebuild the data
-    python build_v3.py --no-show
+    python build_v2.py                 # build + open
+    python build_v2.py --refresh       # re-fetch logos and rebuild the data
+    python build_v2.py --no-show
 
 The output is one self-contained HTML file: d3, the stylesheet, the script
 and all 110 logos are inlined, so it works with the network switched off.

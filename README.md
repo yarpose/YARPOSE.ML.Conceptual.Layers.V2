@@ -35,7 +35,7 @@ a plate's width, because the geometry that avoided overlap forced the plates
 huge), and the static export kept distorting because a quad's shape depended
 on a camera elevation that had to be matched by hand.
 
-Both v3 views fix that at the root:
+Both v2 views fix that at the root:
 
 - **2-D** — a logo is an SVG `<image>`. Crisp at any zoom, the browser does
   the layout, 1.3 MB instead of 11 MB.
@@ -182,7 +182,7 @@ and runs on every build:
 python ailayers/taxonomy.py
 ```
 
-Then `python build_v3.py --refresh` to rebuild.
+Then `python build_v2.py --refresh` to rebuild.
 
 ---
 
@@ -267,7 +267,7 @@ out/                       generated HTML and dataset.json
 --refresh                  rebuild the dataset (re-reads every logo)
 --logo-px N                logo raster size (default 112)
 --no-show                  write the file without opening a browser
--o, --out PATH             output path (default out/ai_layers_v3.html;
+-o, --out PATH             output path (default out/ai_layers_v2.html;
                            the 3-D file is written alongside it)
 ```
 
